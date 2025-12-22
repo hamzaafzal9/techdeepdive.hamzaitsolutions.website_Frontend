@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Abstract futuristic technology background",
+      "imageUrl": "https://images.unsplash.com/photo-1579567761406-4684ee0c75b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0ZWNobm9sb2d5JTIwYWJzdHJhY3R8ZW58MHx8fHwxNzY2MzUxNjIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "technology abstract"
+    },
+    {
+      "id": "pc-build-guide",
+      "description": "A custom built PC with RGB lighting and complex wiring",
+      "imageUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb21wdXRlciUyMGdhbWluZ3xlbnwwfHx8fDE3NjY0MjM5MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "computer gaming"
+    },
+    {
+      "id": "os-comparison",
+      "description": "Logos of Windows, macOS, and Linux on a screen",
+      "imageUrl": "https://images.unsplash.com/photo-1637607699029-8568cd757a5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxvcGVyYXRpbmclMjBzeXN0ZW18ZW58MHx8fHwxNzY2NDIzOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "operating system"
+    },
+    {
+      "id": "best-smartphones-2024",
+      "description": "A lineup of the latest flagship smartphones",
+      "imageUrl": "https://images.unsplash.com/photo-1713470599405-3ca0ae1363f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2JpbGUlMjBwaG9uZXN8ZW58MHx8fHwxNzY2NDIzOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile phones"
+    },
+    {
+      "id": "cpu-deep-dive",
+      "description": "A close-up of a CPU being installed into a motherboard",
+      "imageUrl": "https://images.unsplash.com/photo-1756083895945-a37995995b2a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwcm9jZXNzb3IlMjBjaGlwfGVufDB8fHx8MTc2NjMzMzM4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "processor chip"
+    },
+    {
+      "id": "gpu-explained",
+      "description": "A powerful graphics card with fans spinning",
+      "imageUrl": "https://images.unsplash.com/photo-1634672350437-f9632adc9c3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxncmFwaGljcyUyMGNhcmR8ZW58MHx8fHwxNzY2MzMwMzgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "graphics card"
+    },
+    {
+      "id": "ram-guide",
+      "description": "Several sticks of RAM lined up on a dark surface",
+      "imageUrl": "https://images.unsplash.com/photo-1597852074816-d933c7d2b988?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb21wdXRlciUyMG1lbW9yeXxlbnwwfHx8fDE3NjY0MjM5MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "computer memory"
+    },
+    {
+      "id": "windows-11-tips",
+      "description": "The Windows 11 desktop interface",
+      "imageUrl": "https://images.unsplash.com/photo-1679666600450-827f3486b4b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3aW5kb3dzJTIwZGVza3RvcHxlbnwwfHx8fDE3NjYzNzk1NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "windows desktop"
+    },
+    {
+      "id": "macos-sonoma-features",
+      "description": "The macOS Sonoma desktop with its characteristic wallpaper",
+      "imageUrl": "https://images.unsplash.com/photo-1532286136768-6179f37b9978?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcHBsZSUyMGRlc2t0b3B8ZW58MHx8fHwxNzY2NDIzOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "apple desktop"
+    },
+    {
+      "id": "vs-code-extensions",
+      "description": "The Visual Studio Code editor with colorful code",
+      "imageUrl": "https://images.unsplash.com/photo-1625535163131-9d1fc30ea5f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2RlJTIwZWRpdG9yfGVufDB8fHx8MTc2NjM3NTUwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code editor"
+    },
+    {
+      "id": "samsung-galaxy-s24",
+      "description": "The Samsung Galaxy S24 Ultra phone",
+      "imageUrl": "https://images.unsplash.com/photo-1721864428894-3900930506aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzYW1zdW5nJTIwcGhvbmV8ZW58MHx8fHwxNzY2NDEwMTUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "samsung phone"
+    },
+    {
+      "id": "iphone-15-pro",
+      "description": "The Apple iPhone 15 Pro",
+      "imageUrl": "https://images.unsplash.com/photo-1535303311164-664fc9ec6532?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhcHBsZSUyMGlwaG9uZXxlbnwwfHx8fDE3NjY0MjM4NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "apple iphone"
+    },
+    {
+      "id": "google-pixel-8",
+      "description": "The Google Pixel 8 phone",
+      "imageUrl": "https://images.unsplash.com/photo-1635870723802-e88d76ae324e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnb29nbGUlMjBwaXhlbHxlbnwwfHx8fDE3NjYzNDE4MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "google pixel"
+    }
+  ]
 }
