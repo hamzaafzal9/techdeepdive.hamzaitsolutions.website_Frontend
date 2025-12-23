@@ -8,7 +8,7 @@ export type Post = {
 };
 
 export type InfoItem = {
-  id: string;
+  id:string;
   name: string;
   description: string;
   imageId: string;
@@ -47,6 +47,22 @@ export const blogPosts: Post[] = [
     date: '2024-07-08',
     imageId: 'cpu-deep-dive',
   },
+  {
+    id: '5',
+    title: ' Mastering Your Workflow: Top 10 VS Code Extensions',
+    excerpt: 'Boost your productivity with these essential extensions for Visual Studio Code, covering everything from debugging to Docker.',
+    category: 'Software',
+    date: '2024-07-18',
+    imageId: 'vs-code-extensions',
+  },
+  {
+    id: '6',
+    title: 'The Foldable Revolution: Are Folding Phones Ready for Primetime?',
+    excerpt: 'We examine the pros and cons of the latest foldable devices and whether they are worth the premium price tag.',
+    category: 'Mobiles',
+    date: '2024-07-16',
+    imageId: 'foldable-phone',
+  },
 ];
 
 export const hardwareItems: InfoItem[] = [
@@ -67,6 +83,18 @@ export const hardwareItems: InfoItem[] = [
         name: 'Memory (RAM)',
         description: 'Understand DDR4 vs. DDR5, speeds, and how much RAM you really need.',
         imageId: 'ram-guide'
+    },
+    {
+        id: 'motherboard-1',
+        name: 'Motherboards',
+        description: 'The backbone of your PC. Learn about chipsets, form factors, and connectivity.',
+        imageId: 'motherboard-guide'
+    },
+    {
+        id: 'storage-1',
+        name: 'Storage (SSD & HDD)',
+        description: 'From lightning-fast NVMe SSDs to high-capacity HDDs, find the right storage solution.',
+        imageId: 'storage-guide'
     }
 ];
 
@@ -88,6 +116,18 @@ export const softwareItems: InfoItem[] = [
         name: 'VS Code Extensions',
         description: 'Boost your productivity with these must-have extensions for developers.',
         imageId: 'vs-code-extensions'
+    },
+    {
+        id: 'linux-distro-1',
+        name: 'Linux Distributions',
+        description: 'Explore the world of open-source with guides on Ubuntu, Fedora, and more.',
+        imageId: 'linux-distros'
+    },
+    {
+        id: 'browser-1',
+        name: 'Browser Comparisons',
+        description: 'Chrome vs. Firefox vs. Edge vs. Safari. Which browser reigns supreme?',
+        imageId: 'browser-wars'
     }
 ];
 
@@ -109,5 +149,17 @@ export const mobileItems: InfoItem[] = [
         name: 'Google Pixel',
         description: 'Discover the power of AI and computational photography in Google\'s phones.',
         imageId: 'google-pixel-8'
+    },
+    {
+        id: 'oneplus-1',
+        name: 'OnePlus Devices',
+        description: 'Known for their "Never Settle" philosophy, explore the best from OnePlus.',
+        imageId: 'oneplus-phone'
+    },
+    {
+        id: 'mobile-os-1',
+        name: 'Android vs. iOS',
+        description: 'A detailed comparison between the two dominant mobile operating systems.',
+        imageId: 'android-vs-ios'
     }
 ];
