@@ -27,8 +27,6 @@ export function MainNav() {
           <SidebarMenuButton asChild isActive={item.isActive} tooltip={item.label}>
             <Link
               href={item.href}
-              target="_blank"
-              rel="noopener noreferrer"
             >
               {item.icon}
               <span>{item.label}</span>

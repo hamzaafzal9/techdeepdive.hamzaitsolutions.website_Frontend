@@ -3,6 +3,7 @@ import { PageHeader } from '@/components/page-header';
 import { blogPosts } from '@/lib/data';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Image from 'next/image';
+import { SearchBar } from '@/components/search-bar';
 
 export default function Home() {
   const heroImage = PlaceHolderImages.find(
@@ -25,7 +26,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-background/70 z-10" />
         <div className="z-20 relative max-w-4xl mx-auto px-4">
           <h1 className="text-4xl md:text-6xl font-headline font-bold text-primary animate-fade-in-down">
-            Tech Deep Dive
+            Hamza IT Solutions
           </h1>
           <p className="mt-4 text-lg md:text-xl text-foreground/80 animate-fade-in-up">
             Your daily source for tech news, reviews, and guides.
@@ -34,7 +35,10 @@ export default function Home() {
       </section>
 
       <main className="container mx-auto py-12 px-4">
-        <PageHeader title="Latest Articles" />
+        <div className="flex justify-between items-center mb-8">
+            <PageHeader title="Latest Articles" />
+            <SearchBar />
+        </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
           {blogPosts.map((post) => (
             <BlogPostCard key={post.id} post={post} />

@@ -13,7 +13,7 @@ import { CircuitBoard } from 'lucide-react';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Tech Deep Dive',
+  title: 'Hamza IT Solutions',
   description: 'Your daily source for tech news, reviews, and guides.',
 };
 
@@ -46,13 +46,11 @@ export default function RootLayout({
             <SidebarHeader>
               <Link
                 href="/"
-                target="_blank"
-                rel="noopener noreferrer"
                 className="flex items-center gap-2"
               >
                 <CircuitBoard className="size-8 text-primary" />
                 <h1 className="text-xl font-headline font-bold">
-                  Tech Deep Dive
+                  Hamza IT Solutions
                 </h1>
               </Link>
             </SidebarHeader>
