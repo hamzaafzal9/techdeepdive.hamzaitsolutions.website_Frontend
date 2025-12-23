@@ -4,7 +4,7 @@ const isGithubActions = process.env.GITHUB_ACTIONS === 'true';
 
 const nextConfig: NextConfig = {
   output: 'export',
-  basePath: isGithubActions ? '/hamza-it-solutions' : '',
+  basePath: isGithubActions ? '/techdeepdive.hamzaitsolutions.website_Frontend' : '',
   typescript: {
     ignoreBuildErrors: true,
   },
