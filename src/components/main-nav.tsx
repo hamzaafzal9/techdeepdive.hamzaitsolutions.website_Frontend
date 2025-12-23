@@ -25,7 +25,11 @@ export function MainNav() {
       {menuItems.map((item) => (
         <SidebarMenuItem key={item.href}>
           <SidebarMenuButton asChild isActive={item.isActive} tooltip={item.label}>
-            <Link href={item.href}>
+            <Link
+              href={item.href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               {item.icon}
               <span>{item.label}</span>
             </Link>

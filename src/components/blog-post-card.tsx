@@ -10,7 +10,7 @@ export function BlogPostCard({ post }: { post: Post }) {
   const image = PlaceHolderImages.find((img) => img.id === post.imageId);
 
   return (
-    <Link href="#" className="group">
+    <Link href="#" className="group" target="_blank" rel="noopener noreferrer">
       <Card className="h-full overflow-hidden transition-all duration-300 hover:border-primary hover:shadow-lg hover:shadow-primary/20">
         <CardHeader className="p-0">
           <div className="relative h-48 w-full">

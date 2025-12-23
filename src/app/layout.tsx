@@ -44,7 +44,12 @@ export default function RootLayout({
         <SidebarProvider>
           <Sidebar>
             <SidebarHeader>
-              <Link href="/" className="flex items-center gap-2">
+              <Link
+                href="/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2"
+              >
                 <CircuitBoard className="size-8 text-primary" />
                 <h1 className="text-xl font-headline font-bold">
                   Tech Deep Dive
