@@ -65,101 +65,32 @@ export const blogPosts: Post[] = [
   },
 ];
 
-export const hardwareItems: InfoItem[] = [
-    {
-        id: 'cpu-1',
-        name: 'Processors (CPU)',
-        description: 'The brain of the computer. Explore guides on Intel, AMD, and more.',
-        imageId: 'cpu-deep-dive'
-    },
-    {
-        id: 'gpu-1',
-        name: 'Graphics Cards (GPU)',
-        description: 'Powering everything from gaming to AI. Compare NVIDIA, AMD, and Intel GPUs.',
-        imageId: 'gpu-explained'
-    },
-    {
-        id: 'ram-1',
-        name: 'Memory (RAM)',
-        description: 'Understand DDR4 vs. DDR5, speeds, and how much RAM you really need.',
-        imageId: 'ram-guide'
-    },
-    {
-        id: 'motherboard-1',
-        name: 'Motherboards',
-        description: 'The backbone of your PC. Learn about chipsets, form factors, and connectivity.',
-        imageId: 'motherboard-guide'
-    },
-    {
-        id: 'storage-1',
-        name: 'Storage (SSD & HDD)',
-        description: 'From lightning-fast NVMe SSDs to high-capacity HDDs, find the right storage solution.',
-        imageId: 'storage-guide'
-    }
-];
+export const hardwareItems: InfoItem[] = Array.from({ length: 50 }, (_, i) => {
+    const id = i + 1;
+    return {
+        id: `hardware-${id}`,
+        name: `Hardware Component ${id}`,
+        description: `This is a detailed description for hardware component ${id}. Learn all about its specs, performance, and use cases.`,
+        imageId: `hardware-item-${id}`
+    };
+});
 
-export const softwareItems: InfoItem[] = [
-    {
-        id: 'os-1',
-        name: 'Windows 11',
-        description: 'Tips, tricks, and tutorials for Microsoft\'s latest operating system.',
-        imageId: 'windows-11-tips'
-    },
-    {
-        id: 'os-2',
-        name: 'macOS Sonoma',
-        description: 'Get the most out of your Mac with our guides on Apple\'s desktop OS.',
-        imageId: 'macos-sonoma-features'
-    },
-    {
-        id: 'app-1',
-        name: 'VS Code Extensions',
-        description: 'Boost your productivity with these must-have extensions for developers.',
-        imageId: 'vs-code-extensions'
-    },
-    {
-        id: 'linux-distro-1',
-        name: 'Linux Distributions',
-        description: 'Explore the world of open-source with guides on Ubuntu, Fedora, and more.',
-        imageId: 'linux-distros'
-    },
-    {
-        id: 'browser-1',
-        name: 'Browser Comparisons',
-        description: 'Chrome vs. Firefox vs. Edge vs. Safari. Which browser reigns supreme?',
-        imageId: 'browser-wars'
-    }
-];
+export const softwareItems: InfoItem[] = Array.from({ length: 50 }, (_, i) => {
+    const id = i + 1;
+    return {
+        id: `software-${id}`,
+        name: `Software Application ${id}`,
+        description: `This is a guide for software application ${id}. Discover its features, tutorials, and pro tips to master it.`,
+        imageId: `software-item-${id}`
+    };
+});
 
-export const mobileItems: InfoItem[] = [
-    {
-        id: 'mobile-1',
-        name: 'Samsung Galaxy Series',
-        description: 'Explore the latest features and specs of Samsung\'s flagship phones.',
-        imageId: 'samsung-galaxy-s24'
-    },
-    {
-        id: 'mobile-2',
-        name: 'Apple iPhone',
-        description: 'From the camera systems to iOS deep dives, everything you need to know.',
-        imageId: 'iphone-15-pro'
-    },
-    {
-        id: 'mobile-3',
-        name: 'Google Pixel',
-        description: 'Discover the power of AI and computational photography in Google\'s phones.',
-        imageId: 'google-pixel-8'
-    },
-    {
-        id: 'oneplus-1',
-        name: 'OnePlus Devices',
-        description: 'Known for their "Never Settle" philosophy, explore the best from OnePlus.',
-        imageId: 'oneplus-phone'
-    },
-    {
-        id: 'mobile-os-1',
-        name: 'Android vs. iOS',
-        description: 'A detailed comparison between the two dominant mobile operating systems.',
-        imageId: 'android-vs-ios'
-    }
-];
+export const mobileItems: InfoItem[] = Array.from({ length: 50 }, (_, i) => {
+    const id = i + 1;
+    return {
+        id: `mobile-${id}`,
+        name: `Mobile Device ${id}`,
+        description: `Explore the review of mobile device ${id}. We cover its camera, battery life, performance, and value for money.`,
+        imageId: `mobile-item-${id}`
+    };
+});

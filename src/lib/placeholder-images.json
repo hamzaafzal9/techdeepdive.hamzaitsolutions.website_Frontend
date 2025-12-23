@@ -31,52 +31,10 @@
       "imageHint": "processor chip"
     },
     {
-      "id": "gpu-explained",
-      "description": "A powerful graphics card with fans spinning",
-      "imageUrl": "https://images.unsplash.com/photo-1634672350437-f9632adc9c3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxncmFwaGljcyUyMGNhcmR8ZW58MHx8fHwxNzY2MzMwMzgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "graphics card"
-    },
-    {
-      "id": "ram-guide",
-      "description": "Several sticks of RAM lined up on a dark surface",
-      "imageUrl": "https://images.unsplash.com/photo-1597852074816-d933c7d2b988?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb21wdXRlciUyMG1lbW9yeXxlbnwwfHx8fDE3NjY0MjM5MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "computer memory"
-    },
-    {
-      "id": "windows-11-tips",
-      "description": "The Windows 11 desktop interface",
-      "imageUrl": "https://images.unsplash.com/photo-1679666600450-827f3486b4b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3aW5kb3dzJTIwZGVza3RvcHxlbnwwfHx8fDE3NjYzNzk1NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "windows desktop"
-    },
-    {
-      "id": "macos-sonoma-features",
-      "description": "The macOS Sonoma desktop with its characteristic wallpaper",
-      "imageUrl": "https://images.unsplash.com/photo-1532286136768-6179f37b9978?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcHBsZSUyMGRlc2t0b3B8ZW58MHx8fHwxNzY2NDIzOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "apple desktop"
-    },
-    {
       "id": "vs-code-extensions",
       "description": "The Visual Studio Code editor with colorful code",
       "imageUrl": "https://images.unsplash.com/photo-1625535163131-9d1fc30ea5f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2RlJTIwZWRpdG9yfGVufDB8fHx8MTc2NjM3NTUwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "code editor"
-    },
-    {
-      "id": "samsung-galaxy-s24",
-      "description": "The Samsung Galaxy S24 Ultra phone",
-      "imageUrl": "https://images.unsplash.com/photo-1721864428894-3900930506aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzYW1zdW5nJTIwcGhvbmV8ZW58MHx8fHwxNzY2NDEwMTUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "samsung phone"
-    },
-    {
-      "id": "iphone-15-pro",
-      "description": "The Apple iPhone 15 Pro",
-      "imageUrl": "https://images.unsplash.com/photo-1535303311164-664fc9ec6532?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhcHBsZSUyMGlwaG9uZXxlbnwwfHx8fDE3NjY0MjM4NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "apple iphone"
-    },
-    {
-      "id": "google-pixel-8",
-      "description": "The Google Pixel 8 phone",
-      "imageUrl": "https://images.unsplash.com/photo-1635870723802-e88d76ae324e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnb29nbGUlMjBwaXhlbHxlbnwwfHx8fDE3NjYzNDE4MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "google pixel"
     },
     {
       "id": "foldable-phone",
@@ -85,40 +43,904 @@
       "imageHint": "foldable phone"
     },
     {
-      "id": "motherboard-guide",
-      "description": "A close up of a computer motherboard showing circuits and slots",
-      "imageUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb21wdXRlciUyMGdhbWluZ3xlbnwwfHx8fDE3NjY0MjM5MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "computer motherboard"
+      "id": "hardware-item-1",
+      "description": "Placeholder image for hardware item 1",
+      "imageUrl": "https://images.unsplash.com/photo-1610642436394-81749134ffe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
     },
     {
-      "id": "storage-guide",
-      "description": "An NVMe SSD next to a traditional hard drive",
-      "imageUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb21wdXRlciUyMGdhbWluZ3xlbnwwfHx8fDE3NjY0MjM5MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "computer storage"
+      "id": "hardware-item-2",
+      "description": "Placeholder image for hardware item 2",
+      "imageUrl": "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
     },
     {
-      "id": "linux-distros",
-      "description": "The logos of popular Linux distributions like Ubuntu and Fedora",
-      "imageUrl": "https://images.unsplash.com/photo-1637607699029-8568cd757a5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxvcGVyYXRpbmclMjBzeXN0ZW18ZW58MHx8fHwxNzY2NDIzOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "linux logos"
+      "id": "hardware-item-3",
+      "description": "Placeholder image for hardware item 3",
+      "imageUrl": "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
     },
     {
-      "id": "browser-wars",
-      "description": "Logos of Chrome, Firefox, Safari, and Edge browsers facing off",
-      "imageUrl": "https://images.unsplash.com/photo-1637607699029-8568cd757a5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxvcGVyYXRpbmclMjBzeXN0ZW18ZW58MHx8fHwxNzY2NDIzOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "browser logos"
+      "id": "hardware-item-4",
+      "description": "Placeholder image for hardware item 4",
+      "imageUrl": "https://images.unsplash.com/photo-1603025832120-e0b4ac855d3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
     },
     {
-      "id": "oneplus-phone",
-      "description": "A sleek OnePlus smartphone showcasing its design",
-      "imageUrl": "https://images.unsplash.com/photo-1713470599405-3ca0ae1363f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2JpbGUlMjBwaG9uZXN8ZW58MHx8fHwxNzY2NDIzOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "oneplus phone"
+      "id": "hardware-item-5",
+      "description": "Placeholder image for hardware item 5",
+      "imageUrl": "https://images.unsplash.com/photo-1584809923235-fabdba83d1df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
     },
     {
-      "id": "android-vs-ios",
-      "description": "The Android and Apple logos on a split background",
-      "imageUrl": "https://images.unsplash.com/photo-1637607699029-8568cd757a5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxvcGVyYXRpbmclMjBzeXN0ZW18ZW58MHx8fHwxNzY2NDIzOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "mobile os"
+      "id": "hardware-item-6",
+      "description": "Placeholder image for hardware item 6",
+      "imageUrl": "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-7",
+      "description": "Placeholder image for hardware item 7",
+      "imageUrl": "https://images.unsplash.com/photo-1642736666381-690dea1de22b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-8",
+      "description": "Placeholder image for hardware item 8",
+      "imageUrl": "https://images.unsplash.com/photo-1584809923235-fabdba83d1df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-9",
+      "description": "Placeholder image for hardware item 9",
+      "imageUrl": "https://images.unsplash.com/photo-1642736670762-dd634932a212?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-10",
+      "description": "Placeholder image for hardware item 10",
+      "imageUrl": "https://images.unsplash.com/photo-1603025832120-e0b4ac855d3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-11",
+      "description": "Placeholder image for hardware item 11",
+      "imageUrl": "https://images.unsplash.com/photo-1584809923235-fabdba83d1df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-12",
+      "description": "Placeholder image for hardware item 12",
+      "imageUrl": "https://images.unsplash.com/photo-1588732283387-96e6650e7fae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-13",
+      "description": "Placeholder image for hardware item 13",
+      "imageUrl": "https://images.unsplash.com/photo-1642736670762-dd634932a212?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-14",
+      "description": "Placeholder image for hardware item 14",
+      "imageUrl": "https://images.unsplash.com/photo-1603025832120-e0b4ac855d3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-15",
+      "description": "Placeholder image for hardware item 15",
+      "imageUrl": "https://images.unsplash.com/photo-1583267925969-38a6ef351faa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-16",
+      "description": "Placeholder image for hardware item 16",
+      "imageUrl": "https://images.unsplash.com/photo-1642736666381-690dea1de22b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-17",
+      "description": "Placeholder image for hardware item 17",
+      "imageUrl": "https://images.unsplash.com/photo-1610642436394-81749134ffe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-18",
+      "description": "Placeholder image for hardware item 18",
+      "imageUrl": "https://images.unsplash.com/photo-1642736656789-65a6a0abbf04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-19",
+      "description": "Placeholder image for hardware item 19",
+      "imageUrl": "https://images.unsplash.com/photo-1697952431907-8542919a16b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFyZHdhcmUlMjB0ZWNofGVufDB8fHx8MTc2NjQ2OTc2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-20",
+      "description": "Placeholder image for hardware item 20",
+      "imageUrl": "https://images.unsplash.com/photo-1584809923235-fabdba83d1df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-21",
+      "description": "Placeholder image for hardware item 21",
+      "imageUrl": "https://images.unsplash.com/photo-1610642436394-81749134ffe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-22",
+      "description": "Placeholder image for hardware item 22",
+      "imageUrl": "https://images.unsplash.com/photo-1603025832120-e0b4ac855d3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-23",
+      "description": "Placeholder image for hardware item 23",
+      "imageUrl": "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-24",
+      "description": "Placeholder image for hardware item 24",
+      "imageUrl": "https://images.unsplash.com/photo-1642736656789-65a6a0abbf04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-25",
+      "description": "Placeholder image for hardware item 25",
+      "imageUrl": "https://images.unsplash.com/photo-1583267925969-38a6ef351faa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-26",
+      "description": "Placeholder image for hardware item 26",
+      "imageUrl": "https://images.unsplash.com/photo-1583267925969-38a6ef351faa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-27",
+      "description": "Placeholder image for hardware item 27",
+      "imageUrl": "https://images.unsplash.com/photo-1610642436394-81749134ffe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-28",
+      "description": "Placeholder image for hardware item 28",
+      "imageUrl": "https://images.unsplash.com/photo-1588732283387-96e6650e7fae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-29",
+      "description": "Placeholder image for hardware item 29",
+      "imageUrl": "https://images.unsplash.com/photo-1583267925969-38a6ef351faa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-30",
+      "description": "Placeholder image for hardware item 30",
+      "imageUrl": "https://images.unsplash.com/photo-1610642436394-81749134ffe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-31",
+      "description": "Placeholder image for hardware item 31",
+      "imageUrl": "https://images.unsplash.com/photo-1642736656789-65a6a0abbf04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-32",
+      "description": "Placeholder image for hardware item 32",
+      "imageUrl": "https://images.unsplash.com/photo-1588732283387-96e6650e7fae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-33",
+      "description": "Placeholder image for hardware item 33",
+      "imageUrl": "https://images.unsplash.com/photo-1697952431907-8542919a16b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFyZHdhcmUlMjB0ZWNofGVufDB8fHx8MTc2NjQ2OTc2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-34",
+      "description": "Placeholder image for hardware item 34",
+      "imageUrl": "https://images.unsplash.com/photo-1588732283387-96e6650e7fae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-35",
+      "description": "Placeholder image for hardware item 35",
+      "imageUrl": "https://images.unsplash.com/photo-1603025832120-e0b4ac855d3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-36",
+      "description": "Placeholder image for hardware item 36",
+      "imageUrl": "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-37",
+      "description": "Placeholder image for hardware item 37",
+      "imageUrl": "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-38",
+      "description": "Placeholder image for hardware item 38",
+      "imageUrl": "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-39",
+      "description": "Placeholder image for hardware item 39",
+      "imageUrl": "https://images.unsplash.com/photo-1588732283387-96e6650e7fae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-40",
+      "description": "Placeholder image for hardware item 40",
+      "imageUrl": "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-41",
+      "description": "Placeholder image for hardware item 41",
+      "imageUrl": "https://images.unsplash.com/photo-1610642436394-81749134ffe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-42",
+      "description": "Placeholder image for hardware item 42",
+      "imageUrl": "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-43",
+      "description": "Placeholder image for hardware item 43",
+      "imageUrl": "https://images.unsplash.com/photo-1583267925969-38a6ef351faa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-44",
+      "description": "Placeholder image for hardware item 44",
+      "imageUrl": "https://images.unsplash.com/photo-1697952431907-8542919a16b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFyZHdhcmUlMjB0ZWNofGVufDB8fHx8MTc2NjQ2OTc2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-45",
+      "description": "Placeholder image for hardware item 45",
+      "imageUrl": "https://images.unsplash.com/photo-1584809923235-fabdba83d1df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-46",
+      "description": "Placeholder image for hardware item 46",
+      "imageUrl": "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-47",
+      "description": "Placeholder image for hardware item 47",
+      "imageUrl": "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-48",
+      "description": "Placeholder image for hardware item 48",
+      "imageUrl": "https://images.unsplash.com/photo-1610642436394-81749134ffe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-49",
+      "description": "Placeholder image for hardware item 49",
+      "imageUrl": "https://images.unsplash.com/photo-1642736666381-690dea1de22b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "hardware-item-50",
+      "description": "Placeholder image for hardware item 50",
+      "imageUrl": "https://images.unsplash.com/photo-1642736666381-690dea1de22b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoYXJkd2FyZSUyMHRlY2h8ZW58MHx8fHwxNzY2NDY5NzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware tech"
+    },
+    {
+      "id": "software-item-1",
+      "description": "Placeholder image for software item 1",
+      "imageUrl": "https://images.unsplash.com/photo-1764557222271-9d0556161d35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-2",
+      "description": "Placeholder image for software item 2",
+      "imageUrl": "https://images.unsplash.com/photo-1758780690553-8bc703fabca6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-3",
+      "description": "Placeholder image for software item 3",
+      "imageUrl": "https://images.unsplash.com/photo-1760548425425-e42e77fa38f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-4",
+      "description": "Placeholder image for software item 4",
+      "imageUrl": "https://images.unsplash.com/photo-1759752394755-1241472b589d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-5",
+      "description": "Placeholder image for software item 5",
+      "imageUrl": "https://images.unsplash.com/photo-1759752394755-1241472b589d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-6",
+      "description": "Placeholder image for software item 6",
+      "imageUrl": "https://images.unsplash.com/photo-1700887937204-69f8b8400ace?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-7",
+      "description": "Placeholder image for software item 7",
+      "imageUrl": "https://images.unsplash.com/photo-1759752394755-1241472b589d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-8",
+      "description": "Placeholder image for software item 8",
+      "imageUrl": "https://images.unsplash.com/photo-1700887944225-f148dd124305?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-9",
+      "description": "Placeholder image for software item 9",
+      "imageUrl": "https://images.unsplash.com/photo-1763107236278-1de2d374bb60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-10",
+      "description": "Placeholder image for software item 10",
+      "imageUrl": "https://images.unsplash.com/photo-1764557222299-5cce88abe80c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c29mdHdhcmUlMjBpbnRlcmZhY2V8ZW58MHx8fHwxNzY2MzcxNjA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-11",
+      "description": "Placeholder image for software item 11",
+      "imageUrl": "https://images.unsplash.com/photo-1754548930550-be9fa88874f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-12",
+      "description": "Placeholder image for software item 12",
+      "imageUrl": "https://images.unsplash.com/photo-1762340277380-04c2c30d0ef8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-13",
+      "description": "Placeholder image for software item 13",
+      "imageUrl": "https://images.unsplash.com/photo-1760548425425-e42e77fa38f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-14",
+      "description": "Placeholder image for software item 14",
+      "imageUrl": "https://images.unsplash.com/photo-1758780690553-8bc703fabca6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-15",
+      "description": "Placeholder image for software item 15",
+      "imageUrl": "https://images.unsplash.com/photo-1764557222271-9d0556161d35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-16",
+      "description": "Placeholder image for software item 16",
+      "imageUrl": "https://images.unsplash.com/photo-1764557222271-9d0556161d35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-17",
+      "description": "Placeholder image for software item 17",
+      "imageUrl": "https://images.unsplash.com/photo-1700887944225-f148dd124305?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-18",
+      "description": "Placeholder image for software item 18",
+      "imageUrl": "https://images.unsplash.com/photo-1763107236278-1de2d374bb60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-19",
+      "description": "Placeholder image for software item 19",
+      "imageUrl": "https://images.unsplash.com/photo-1764557222271-9d0556161d35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-20",
+      "description": "Placeholder image for software item 20",
+      "imageUrl": "https://images.unsplash.com/photo-1764557222271-9d0556161d35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-21",
+      "description": "Placeholder image for software item 21",
+      "imageUrl": "https://images.unsplash.com/photo-1764557222299-5cce88abe80c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c29mdHdhcmUlMjBpbnRlcmZhY2V8ZW58MHx8fHwxNzY2MzcxNjA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-22",
+      "description": "Placeholder image for software item 22",
+      "imageUrl": "https://images.unsplash.com/photo-1763107236278-1de2d374bb60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-23",
+      "description": "Placeholder image for software item 23",
+      "imageUrl": "https://images.unsplash.com/photo-1700887944225-f148dd124305?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-24",
+      "description": "Placeholder image for software item 24",
+      "imageUrl": "https://images.unsplash.com/photo-1763107236278-1de2d374bb60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-25",
+      "description": "Placeholder image for software item 25",
+      "imageUrl": "https://images.unsplash.com/photo-1700887937204-69f8b8400ace?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-26",
+      "description": "Placeholder image for software item 26",
+      "imageUrl": "https://images.unsplash.com/photo-1764557222299-5cce88abe80c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c29mdHdhcmUlMjBpbnRlcmZhY2V8ZW58MHx8fHwxNzY2MzcxNjA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-27",
+      "description": "Placeholder image for software item 27",
+      "imageUrl": "https://images.unsplash.com/photo-1759752394755-1241472b589d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-28",
+      "description": "Placeholder image for software item 28",
+      "imageUrl": "https://images.unsplash.com/photo-1700887944225-f148dd124305?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-29",
+      "description": "Placeholder image for software item 29",
+      "imageUrl": "https://images.unsplash.com/photo-1758780690553-8bc703fabca6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-30",
+      "description": "Placeholder image for software item 30",
+      "imageUrl": "https://images.unsplash.com/photo-1759752394755-1241472b589d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-31",
+      "description": "Placeholder image for software item 31",
+      "imageUrl": "https://images.unsplash.com/photo-1764557222299-5cce88abe80c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c29mdHdhcmUlMjBpbnRlcmZhY2V8ZW58MHx8fHwxNzY2MzcxNjA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-32",
+      "description": "Placeholder image for software item 32",
+      "imageUrl": "https://images.unsplash.com/photo-1763107236278-1de2d374bb60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-33",
+      "description": "Placeholder image for software item 33",
+      "imageUrl": "https://images.unsplash.com/photo-1762340277380-04c2c30d0ef8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-34",
+      "description": "Placeholder image for software item 34",
+      "imageUrl": "https://images.unsplash.com/photo-1764557222271-9d0556161d35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-35",
+      "description": "Placeholder image for software item 35",
+      "imageUrl": "https://images.unsplash.com/photo-1762340277380-04c2c30d0ef8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-36",
+      "description": "Placeholder image for software item 36",
+      "imageUrl": "https://images.unsplash.com/photo-1759752394755-1241472b589d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-37",
+      "description": "Placeholder image for software item 37",
+      "imageUrl": "https://images.unsplash.com/photo-1700887944225-f148dd124305?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-38",
+      "description": "Placeholder image for software item 38",
+      "imageUrl": "https://images.unsplash.com/photo-1754548930550-be9fa88874f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-39",
+      "description": "Placeholder image for software item 39",
+      "imageUrl": "https://images.unsplash.com/photo-1759752394755-1241472b589d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-40",
+      "description": "Placeholder image for software item 40",
+      "imageUrl": "https://images.unsplash.com/photo-1763107236278-1de2d374bb60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-41",
+      "description": "Placeholder image for software item 41",
+      "imageUrl": "https://images.unsplash.com/photo-1700887944225-f148dd124305?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-42",
+      "description": "Placeholder image for software item 42",
+      "imageUrl": "https://images.unsplash.com/photo-1763107236278-1de2d374bb60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-43",
+      "description": "Placeholder image for software item 43",
+      "imageUrl": "https://images.unsplash.com/photo-1758780690553-8bc703fabca6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-44",
+      "description": "Placeholder image for software item 44",
+      "imageUrl": "https://images.unsplash.com/photo-1764557222271-9d0556161d35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-45",
+      "description": "Placeholder image for software item 45",
+      "imageUrl": "https://images.unsplash.com/photo-1762340277380-04c2c30d0ef8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-46",
+      "description": "Placeholder image for software item 46",
+      "imageUrl": "https://images.unsplash.com/photo-1700887937204-69f8b8400ace?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-47",
+      "description": "Placeholder image for software item 47",
+      "imageUrl": "https://images.unsplash.com/photo-1759752394755-1241472b589d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-48",
+      "description": "Placeholder image for software item 48",
+      "imageUrl": "https://images.unsplash.com/photo-1763107236278-1de2d374bb60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-49",
+      "description": "Placeholder image for software item 49",
+      "imageUrl": "https://images.unsplash.com/photo-1764557222299-5cce88abe80c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c29mdHdhcmUlMjBpbnRlcmZhY2V8ZW58MHx8fHwxNzY2MzcxNjA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "software-item-50",
+      "description": "Placeholder image for software item 50",
+      "imageUrl": "https://images.unsplash.com/photo-1764557222271-9d0556161d35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzb2Z0d2FyZSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjYzNzE2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "software interface"
+    },
+    {
+      "id": "mobile-item-1",
+      "description": "Placeholder image for mobile item 1",
+      "imageUrl": "https://images.unsplash.com/photo-1510166306017-c95b009555db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-2",
+      "description": "Placeholder image for mobile item 2",
+      "imageUrl": "https://images.unsplash.com/photo-1758467700580-fcf2e7cdeb12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-3",
+      "description": "Placeholder image for mobile item 3",
+      "imageUrl": "https://images.unsplash.com/photo-1706097081641-160b065eac17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-4",
+      "description": "Placeholder image for mobile item 4",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663426-2fa30181f771?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-5",
+      "description": "Placeholder image for mobile item 5",
+      "imageUrl": "https://images.unsplash.com/photo-1551789028-47bd9d06b118?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-6",
+      "description": "Placeholder image for mobile item 6",
+      "imageUrl": "https://images.unsplash.com/photo-1758467700580-fcf2e7cdeb12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-7",
+      "description": "Placeholder image for mobile item 7",
+      "imageUrl": "https://images.unsplash.com/photo-1706097081641-160b065eac17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-8",
+      "description": "Placeholder image for mobile item 8",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663426-2fa30181f771?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-9",
+      "description": "Placeholder image for mobile item 9",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663464-69d0d62fa2be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-10",
+      "description": "Placeholder image for mobile item 10",
+      "imageUrl": "https://images.unsplash.com/photo-1759820941002-a40d995ff3d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-11",
+      "description": "Placeholder image for mobile item 11",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663426-2fa30181f771?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-12",
+      "description": "Placeholder image for mobile item 12",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663426-2fa30181f771?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-13",
+      "description": "Placeholder image for mobile item 13",
+      "imageUrl": "https://images.unsplash.com/photo-1760360059361-ae79b9b286dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-14",
+      "description": "Placeholder image for mobile item 14",
+      "imageUrl": "https://images.unsplash.com/photo-1759820941002-a40d995ff3d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-15",
+      "description": "Placeholder image for mobile item 15",
+      "imageUrl": "https://images.unsplash.com/photo-1510166306017-c95b009555db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-16",
+      "description": "Placeholder image for mobile item 16",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663459-bd5b739f96d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9iaWxlJTIwZGV2aWNlfGVufDB8fHx8MTc2NjQ2OTc2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-17",
+      "description": "Placeholder image for mobile item 17",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663426-2fa30181f771?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-18",
+      "description": "Placeholder image for mobile item 18",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663464-69d0d62fa2be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-19",
+      "description": "Placeholder image for mobile item 19",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663464-69d0d62fa2be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-20",
+      "description": "Placeholder image for mobile item 20",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663464-69d0d62fa2be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-21",
+      "description": "Placeholder image for mobile item 21",
+      "imageUrl": "https://images.unsplash.com/photo-1758467700580-fcf2e7cdeb12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-22",
+      "description": "Placeholder image for mobile item 22",
+      "imageUrl": "https://images.unsplash.com/photo-1760360059361-ae79b9b286dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-23",
+      "description": "Placeholder image for mobile item 23",
+      "imageUrl": "https://images.unsplash.com/photo-1759820941002-a40d995ff3d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-24",
+      "description": "Placeholder image for mobile item 24",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663426-2fa30181f771?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-25",
+      "description": "Placeholder image for mobile item 25",
+      "imageUrl": "https://images.unsplash.com/photo-1551789028-47bd9d06b118?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-26",
+      "description": "Placeholder image for mobile item 26",
+      "imageUrl": "https://images.unsplash.com/photo-1706097081641-160b065eac17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-27",
+      "description": "Placeholder image for mobile item 27",
+      "imageUrl": "https://images.unsplash.com/photo-1510166306017-c95b009555db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-28",
+      "description": "Placeholder image for mobile item 28",
+      "imageUrl": "https://images.unsplash.com/photo-1551789028-47bd9d06b118?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-29",
+      "description": "Placeholder image for mobile item 29",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663459-bd5b739f96d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9iaWxlJTIwZGV2aWNlfGVufDB8fHx8MTc2NjQ2OTc2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-30",
+      "description": "Placeholder image for mobile item 30",
+      "imageUrl": "https://images.unsplash.com/photo-1551789028-47bd9d06b118?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-31",
+      "description": "Placeholder image for mobile item 31",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663459-bd5b739f96d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9iaWxlJTIwZGV2aWNlfGVufDB8fHx8MTc2NjQ2OTc2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-32",
+      "description": "Placeholder image for mobile item 32",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663459-bd5b739f96d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9iaWxlJTIwZGV2aWNlfGVufDB8fHx8MTc2NjQ2OTc2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-33",
+      "description": "Placeholder image for mobile item 33",
+      "imageUrl": "https://images.unsplash.com/photo-1760360059361-ae79b9b286dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-34",
+      "description": "Placeholder image for mobile item 34",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663459-bd5b739f96d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9iaWxlJTIwZGV2aWNlfGVufDB8fHx8MTc2NjQ2OTc2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-35",
+      "description": "Placeholder image for mobile item 35",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663459-bd5b739f96d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9iaWxlJTIwZGV2aWNlfGVufDB8fHx8MTc2NjQ2OTc2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-36",
+      "description": "Placeholder image for mobile item 36",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663426-2fa30181f771?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-37",
+      "description": "Placeholder image for mobile item 37",
+      "imageUrl": "https://images.unsplash.com/photo-1760360059361-ae79b9b286dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-38",
+      "description": "Placeholder image for mobile item 38",
+      "imageUrl": "https://images.unsplash.com/photo-1706097081641-160b065eac17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-39",
+      "description": "Placeholder image for mobile item 39",
+      "imageUrl": "https://images.unsplash.com/photo-1706097081641-160b065eac17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-40",
+      "description": "Placeholder image for mobile item 40",
+      "imageUrl": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-41",
+      "description": "Placeholder image for mobile item 41",
+      "imageUrl": "https://images.unsplash.com/photo-1510166306017-c95b009555db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-42",
+      "description": "Placeholder image for mobile item 42",
+      "imageUrl": "https://images.unsplash.com/photo-1551789028-47bd9d06b118?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-43",
+      "description": "Placeholder image for mobile item 43",
+      "imageUrl": "https://images.unsplash.com/photo-1758467700580-fcf2e7cdeb12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-44",
+      "description": "Placeholder image for mobile item 44",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663459-bd5b739f96d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9iaWxlJTIwZGV2aWNlfGVufDB8fHx8MTc2NjQ2OTc2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-45",
+      "description": "Placeholder image for mobile item 45",
+      "imageUrl": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-46",
+      "description": "Placeholder image for mobile item 46",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663459-bd5b739f96d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9iaWxlJTIwZGV2aWNlfGVufDB8fHx8MTc2NjQ2OTc2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-47",
+      "description": "Placeholder image for mobile item 47",
+      "imageUrl": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-48",
+      "description": "Placeholder image for mobile item 48",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663459-bd5b739f96d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9iaWxlJTIwZGV2aWNlfGVufDB8fHx8MTc2NjQ2OTc2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-49",
+      "description": "Placeholder image for mobile item 49",
+      "imageUrl": "https://images.unsplash.com/photo-1510166306017-c95b009555db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
+    },
+    {
+      "id": "mobile-item-50",
+      "description": "Placeholder image for mobile item 50",
+      "imageUrl": "https://images.unsplash.com/photo-1758682663464-69d0d62fa2be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2JpbGUlMjBkZXZpY2V8ZW58MHx8fHwxNzY2NDY5NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile device"
     }
   ]
 }
